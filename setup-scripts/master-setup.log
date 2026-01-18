@@ -1,0 +1,17 @@
+creating virtual environment...
+installing tldr...
+⚠️  Note: '/root/.local/bin' is not on your PATH environment variable. These
+    apps will not be globally accessible until your PATH is updated. Run `pipx
+    ensurepath` to automatically add it, or manually modify your PATH in your
+    shell's config file (i.e. ~/.bashrc).
+done! ✨ 🌟 ✨
+Installing to existing venv 'tldr'
+  installed package tldr 3.4.3, installed using Python 3.12.3
+  These apps are now globally available
+    - tldr
+  These manual pages are now globally available
+    - man1/tldr.1
+'tldr' already seems to be installed. Not modifying existing installation in
+'/root/.local/share/pipx/venvs/tldr'. Pass '--force' to force installation.
+'tldr' already seems to be installed. Not modifying existing installation in
+'/root/.local/share/pipx/venvs/tldr'. Pass '--force' to force installation.
