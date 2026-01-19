@@ -4,7 +4,7 @@ source ./shared.sh
 
 LOGS_FILE="setup-logs.log"
 
-APT_PACKAGES=("git" "code" "curl" "zsh" "fzf" "dotnet-sdk-10.0" "gnome-terminal" "flatpak") # Add more package names as needed
+APT_PACKAGES=("git" "code" "curl" "zsh" "fzf" "dotnet-sdk-10.0" "gnome-terminal" "flatpak" "gh") # Add more package names as needed
 FLATPAK_PACKAGES=("com.usebruno.Bruno" "io.dbeaver.DBeaverCommunity" "com.brave.Browser" "com.bitwarden.desktop" "md.obsidian.Obsidian") # Add more Flatpak package IDs as needed
 
 if [ -f "$LOGS_FILE" ]; then
@@ -37,6 +37,12 @@ done
 
 # tldr using pipx
 ./tldr-setup.sh
+
+# rustup and cargo
+./cargo-setup.sh
+
+# ringboard
+./ringboard-setup.sh
 
 #Final Result
 
